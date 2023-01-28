@@ -9,4 +9,8 @@
 
 ## scripting
 
-[[hello world]]
+### [[hello world]]
+
+### [[Variables]]
+
+### [[Functions]]
