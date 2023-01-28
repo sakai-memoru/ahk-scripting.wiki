@@ -1,4 +1,4 @@
-## Hello, world!
+## the script
 
 ```autohotkey
 ;;; global variables
@@ -40,3 +40,21 @@ Main
 }
 
 ```
+
+## reference
+### comment
+- https://www.autohotkey.com/docs/v2/Language.htm#comments
+
+```
+Run "Notepad" ; This is a comment on the same line as a function call.
+```
+
+### hotkeys
+- https://www.autohotkey.com/docs/v2/Hotkeys.htm
+
+|symbol|description|
+| `#`  |Win key|
+| `!`  |alt key|
+| `^`  |ctrl key|
+| `+`  |shift key|
+
