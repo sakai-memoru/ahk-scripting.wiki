@@ -34,8 +34,8 @@ return
 Main
 }
 
-::/run main:: {
-; hotstrings = /run main
+::/run:: {
+; hotstrings = /run
 Main
 }
 
@@ -49,7 +49,15 @@ Main
 Run "Notepad" ; This is a comment on the same line as a function call.
 ```
 
-### hotkeys
+### hotkeys label
+- Hotkeys are sometimes referred to as shortcut keys because of their ability to easily trigger an action such as keyboard macro.
+
+```ahk
+^+m:: {
+; hotkey = ctrl+shift+m
+Main
+}
+```
 - https://www.autohotkey.com/docs/v2/Hotkeys.htm
 
 |symbol|description|
@@ -59,3 +67,42 @@ Run "Notepad" ; This is a comment on the same line as a function call.
 | `^`  |ctrl key|
 | `+`  |shift key|
 
+### hotstrings label
+
+- Although hotstrings are mainly used to expand abbreviations as you type them (auto-replace), they can also be used to launch any scripted actions.
+```ahk
+::/run:: {
+; hotstrings = /run
+Main
+}
+
+```
+- https://www.autohotkey.com/docs/v2/Hotstrings.htm
+
+## functions
+- A function is reusable block of code that can be executed by calling it. 
+
+```ahk
+;;; Main
+Main() {
+; main process
+WriteLine("// ---------- // start")
+name := "AutoHotKey"
+WriteLine("Hello, " name "{!}{!}")
+WriteLine("// ---------- // end..")
+; end_func
+return
+}
+```
+- https://www.autohotkey.com/docs/v2/Functions.htm
+
+[[functions]]
+
+## Built-in Function
+
+- Send
+  + https://www.autohotkey.com/docs/v2/lib/Send.htm
+- FormatTime
+  + https://www.autohotkey.com/docs/v2/lib/FormatTime.htm
+
+[EOF]
