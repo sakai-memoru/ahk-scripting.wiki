@@ -16,8 +16,8 @@
 - Expressions are used to perform one or more operations upon a series of variables, literal strings, and/or literal numbers.
 
 ```ahk
-[if](https://www.autohotkey.com/docs/v2/lib/If.htm) (CurrentSetting > 100 or FoundColor != "Blue")
-    [MsgBox](https://www.autohotkey.com/docs/v2/lib/MsgBox.htm) "The setting is too high or the wrong color is present."
+if (CurrentSetting > 100 or FoundColor != "Blue")
+    MsgBox "The setting is too high or the wrong color is present."
 ```
 
 ### block
