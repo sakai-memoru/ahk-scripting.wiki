@@ -60,7 +60,7 @@ Main
 ### comment
 - https://www.autohotkey.com/docs/v2/Language.htm#comments
 
-```
+```ahk
 Run "Notepad" ; This is a comment on the same line as a function call.
 ```
 
