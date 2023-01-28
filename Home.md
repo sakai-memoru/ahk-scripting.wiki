@@ -9,4 +9,4 @@
 
 ## scripting
 
-[hello world]
+[[hello world]]
