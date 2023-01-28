@@ -1,4 +1,19 @@
-## the script
+## simple code
+
+```
+::/hello:: {
+; hotstrings = /hello
+Send "Hello, world{!}{!}"
+}
+```
+
+- On Notepad editor, type `/hello` and space then hotstrings are replaced into "Hello, world!!".
+
+[![Image from Gyazo](https://i.gyazo.com/b182c01ecb02d4b7a43382bfcd7a7cb2.png)](https://gyazo.com/b182c01ecb02d4b7a43382bfcd7a7cb2)
+
+![replaced](https://i.gyazo.com/d169e946bbc06bf0b4b1cef471562d8e.png)
+
+## sample script
 
 ```autohotkey
 ;;; global variables
