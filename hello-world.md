@@ -1,6 +1,6 @@
 ## simple code
 
-```
+```ahk
 ::/hello:: {
 ; hotstrings = /hello
 Send "Hello, world{!}{!}"
