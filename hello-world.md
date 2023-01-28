@@ -53,6 +53,7 @@ Run "Notepad" ; This is a comment on the same line as a function call.
 - https://www.autohotkey.com/docs/v2/Hotkeys.htm
 
 |symbol|description|
+|------|-----------|
 | `#`  |Win key|
 | `!`  |alt key|
 | `^`  |ctrl key|
