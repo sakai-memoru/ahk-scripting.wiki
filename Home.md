@@ -8,7 +8,7 @@
   + https://www.autohotkey.com/docs/v2/
 
 ## dump
-- [dump wiki]
+- [[dump wiki]]
   
 
 ## List of keys
