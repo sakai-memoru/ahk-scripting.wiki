@@ -7,6 +7,10 @@
 - AutoHotKey Documentation
   + https://www.autohotkey.com/docs/v2/
 
+## dump
+- [dump wiki]
+  
+
 ## List of keys
 - [List of Keys (Keyboard, Mouse and Joystick) | AutoHotkey v2](https://www.autohotkey.com/docs/v2/KeyList.htm)
 	- https://www.autohotkey.com/docs/v2/KeyList.htm
